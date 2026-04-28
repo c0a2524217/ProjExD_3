@@ -190,7 +190,7 @@ def main():
             for j, beam in enumerate(beams):
                 if beam is not None and bomb is not None:
                     if beam.rct.colliderect(bomb.rct):
-                        bombs[i] = None
+                        bombs[i] = None #ビームと爆弾が衝突した場合
                         beams[j] = None
                         score.score += 1
                         exps.append(Explosion(bomb.rct))
